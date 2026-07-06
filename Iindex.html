@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exact Education</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f9ff;
+    color:#333;
+}
+
+header{
+    background:#0056d2;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10%;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,86,210,.75),rgba(0,86,210,.75)),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#fff;
+    color:#0056d2;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    color:#0056d2;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#0056d2;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+    margin-top:40px;
+}
+
+.stat h2{
+    color:#0056d2;
+    font-size:40px;
+}
+
+.contact{
+    background:#0056d2;
+    color:white;
+    text-align:center;
+}
+
+.contact input,
+.contact textarea{
+    width:80%;
+    padding:14px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+}
+
+.contact button{
+    padding:15px 35px;
+    border:none;
+    background:white;
+    color:#0056d2;
+    font-weight:bold;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+footer{
+    background:#003d99;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.stats{
+flex-direction:column;
+gap:20px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">Exact Education</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Learn Today, Lead Tomorrow</h1>
+
+<p>Empowering Students with Quality Education</p>
+
+<a href="#courses" class="btn">Explore Courses</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<div>
+
+<h2>Welcome to Exact Education</h2>
+
+<br>
+
+<p>
+Exact Education provides high-quality learning resources for students preparing for engineering, medical, programming, business, and competitive examinations.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<h2>10K+</h2>
+<p>Students</p>
+</div>
+
+<div class="stat">
+<h2>200+</h2>
+<p>Courses</p>
+</div>
+
+<div class="stat">
+<h2>100%</h2>
+<p>Support</p>
+</div>
+
+</div>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<section id="courses">
+
+<h2 class="section-title">Popular Courses</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Engineering</h3>
+<p>Comprehensive Engineering preparation.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581093588401-12f0f1f0b7f3?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Programming</h3>
+<p>HTML, CSS, JavaScript, Python, Java & C.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Medical</h3>
+<p>NEET and Medical Entrance preparation.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 class="section-title" style="color:white;">Contact Us</h2>
+
+<form onsubmit="return message()">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<br>
+
+<button>Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Exact Education. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+function message(){
+
+alert("Thank you for contacting Exact Education!");
+
+return false;
+
+}
+
+</script>
+
+</body>
+</html>
